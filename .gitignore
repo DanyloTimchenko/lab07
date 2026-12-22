@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.rar
+*.hc
+*.bin
+personal*.txt
+*restored.txt
+protected_image.png
+combined_demo.png
+.env
